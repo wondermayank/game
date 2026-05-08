@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#58bff5">
+    <meta name="description" content="CloudPlay Hub is a responsive PWA game directory with 200+ mobile and PC friendly games.">
+    <title>CloudPlay Hub</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="CloudPlay Hub home">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span>
+          <strong>CloudPlay Hub</strong>
+          <small>200+ games for mobile and PC</small>
+        </span>
+      </a>
+      <nav class="top-actions" aria-label="Primary">
+        <button class="icon-button" id="installButton" type="button" title="Install app" hidden>
+          <span aria-hidden="true">+</span>
+          <span class="visually-hidden">Install app</span>
+        </button>
+        <button class="text-button" id="randomButton" type="button">Random Game</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Lightweight PWA game portal</p>
+          <h1 id="pageTitle">Find games that fit your screen.</h1>
+          <p>Browse arcade, puzzle, racing, sports, strategy, and action games with quick support labels for touch, keyboard, mouse, controller, mobile, and desktop play.</p>
+        </div>
+        <div class="hero-panel" aria-label="Library statistics">
+          <div>
+            <strong id="totalGames">224</strong>
+            <span>games</span>
+          </div>
+          <div>
+            <strong>6</strong>
+            <span>genres</span>
+          </div>
+          <div>
+            <strong>PWA</strong>
+            <span>offline shell</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Game filters">
+        <label class="search-field">
+          <span class="visually-hidden">Search games</span>
+          <input id="searchInput" type="search" placeholder="Search 200+ games..." autocomplete="off">
+        </label>
+        <div class="segmented" role="group" aria-label="Platform filter">
+          <button class="is-active" type="button" data-platform="all">All</button>
+          <button type="button" data-platform="mobile">Mobile</button>
+          <button type="button" data-platform="pc">PC</button>
+          <button type="button" data-platform="both">Both</button>
+        </div>
+        <select id="genreSelect" aria-label="Genre filter">
+          <option value="all">All genres</option>
+        </select>
+      </section>
+
+      <section class="library-strip" aria-label="Current library summary">
+        <p><strong id="visibleCount">224</strong> games shown</p>
+        <p id="supportSummary">Every game lists mobile and PC support.</p>
+      </section>
+
+      <section class="game-grid" id="gameGrid" aria-label="Game library"></section>
+    </main>
+
+    <dialog class="game-dialog" id="gameDialog">
+      <form method="dialog">
+        <button class="close-button" type="submit" aria-label="Close">x</button>
+      </form>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

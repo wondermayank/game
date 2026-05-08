@@ -1,0 +1,18 @@
+{
+  "name": "CloudPlay Hub",
+  "short_name": "CloudPlay",
+  "description": "A light-blue and white PWA game directory with 200+ mobile and PC supported games.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#58bff5",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
